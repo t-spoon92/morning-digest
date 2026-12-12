@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:02:20.523149+00:00",
+  "generated_at": "2026-12-12T23:35:30.840967+00:00",
   "topics": [
     {
       "id": "ai_literacy",
@@ -16,10 +16,11 @@
           "snippet": "Bridging the AI literacy gap: mixed-methods evidence from employers on workforce readiness and curriculum priorities&nbsp;&nbsp;Frontiers",
           "article_type": "Mixed-methods study",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on employer sample size, industry mix, and geographic spread — not evident from title/snippet. Employer perspectives are valuable but may not reflect all workforce needs or educational institution capacity.",
+          "generalisability": "Moderate — employer-focused research identifies workforce readiness gaps, but geographic scope and sector representation are unclear from the title and snippet. Findings may be most relevant to organisations in similar industries and labour markets to the study sample.",
           "takeaways": [
-            "Identify specific AI literacy gaps in your organisation by aligning employer-identified curriculum priorities with current employee skill levels — use this study's employer feedback to benchmark what foundational AI knowledge matters most to your sector.",
-            "Develop targeted upskilling interventions based on workforce readiness data rather than generic AI courses — the mixed-methods approach suggests both quantitative readiness metrics and qualitative insight into which curriculum areas employers prioritise most."
+            "Identify specific AI literacy gaps in your workforce by conducting a needs assessment aligned with employer priorities highlighted in this research — this can inform whether to focus on foundational AI awareness, technical skills, or domain-specific AI application.",
+            "Use curriculum priorities identified by employers to tailor internal upskilling programmes; focus on areas where your organisation's current capability lags behind industry expectations to maximise ROI on training investment.",
+            "Engage with educational and training providers on curriculum design, as the research bridges employer expectations and academic offerings — this partnership approach can help ensure your team develops AI capabilities that are practically relevant."
           ]
         },
         {
@@ -31,11 +32,11 @@
           "snippet": "A competency framework for digital public health in Europe: an updated scoping review | npj Digital Public Health&nbsp;&nbsp;Nature",
           "article_type": "Scoping review",
           "sample": "Europe",
-          "generalisability": "Moderate — focused on European public health context; competency frameworks may be adaptable to other sectors and geographies, but specific health-system references and European regulatory context limit direct application outside this domain.",
+          "generalisability": "Moderate — focused on European public health context; frameworks and competency definitions may differ in other regions (e.g., Australia) due to different healthcare systems, regulatory environments, and digital infrastructure.",
           "takeaways": [
-            "Review identifies core digital competencies needed in public health roles; consider mapping equivalent competencies relevant to your organisation's AI-ready roles to build targeted literacy programmes.",
-            "European scoping review highlights domain-specific competency models; assess whether frameworks developed in public health are transferable to your sector or if custom competency mapping is needed for your workforce.",
-            "Updated review reflects evolving digital landscape; use findings as a benchmark to audit current AI literacy gaps in your teams and prioritise upskilling in underrepresented competency areas."
+            "Use this European competency framework as a reference point to benchmark your organisation's current AI literacy gaps in public health or healthcare settings, then adapt core competencies to the Australian context.",
+            "Identify which digital and AI competencies are most critical for your workforce's current role (e.g., data interpretation, algorithm literacy, digital tool proficiency) rather than trying to build all competencies at once.",
+            "Consider whether your upskilling programme should target foundational digital literacy first, or if employees already have baseline skills and need AI-specific training instead."
           ]
         },
         {
@@ -47,10 +48,10 @@
           "snippet": "Integration of artificial intelligence competencies into a holistic digital literacy framework for middle school education&nbsp;&nbsp;Nature",
           "article_type": "Literature review",
           "sample": "Not specified",
-          "generalisability": "Limited — focuses on middle school education context; applicability to adult workplace AI literacy development unclear without seeing full methodology and geographic scope.",
+          "generalisability": "Limited — focuses on middle school education context; applicability to adult employee AI literacy development in organisational settings requires translation and adaptation.",
           "takeaways": [
-            "AI competencies should be embedded within a broader digital literacy framework rather than taught in isolation, helping learners understand AI's role alongside other digital skills.",
-            "Middle school age represents a critical window for foundational AI literacy; consider whether your organisation's AI upskilling programs address similar foundational gaps for adult learners new to AI concepts."
+            "AI literacy for non-technical audiences benefits from embedding AI competencies within broader digital literacy frameworks rather than treating them as isolated skills — consider how to integrate AI upskilling into existing workplace learning ecosystems.",
+            "Middle school curriculum design principles (e.g., scaffolded competency building, contextual application) may inform how to structure AI literacy programmes for employees with varying technical backgrounds."
           ]
         },
         {
@@ -62,11 +63,10 @@
           "snippet": "From resistance to readiness: faculty development as the key to AI literacy in public health&nbsp;&nbsp;Frontiers",
           "article_type": "Practitioner report",
           "sample": "Not specified",
-          "generalisability": "Limited — focuses on faculty development in public health academia, findings may not generalise to non-academic health settings or other sectors. Geographic scope not stated in snippet.",
+          "generalisability": "Limited — focuses on faculty development in public health education; findings may not generalise to other disciplines or non-academic settings. Specific institutional context not detailed in snippet.",
           "takeaways": [
-            "Faculty development programs can shift mindsets from AI resistance to readiness; design curricula that address educator concerns before scaling AI literacy initiatives across your organisation.",
-            "Target key influencers (academic leaders, respected faculty) early — their buy-in models adoption behaviours and legitimises AI as integral to professional practice, not a threat.",
-            "Build capability incrementally through structured professional development rather than top-down mandates; this reduces defensive reactions and embeds AI literacy as an ongoing competency."
+            "Faculty resistance to AI is addressable through structured development programs; designing interventions that move educators from resistance to readiness can cascade AI literacy to students.",
+            "In professional education contexts, trainer/educator capability in AI is a critical bottleneck — investing in faculty development before rolling out AI curriculum can improve adoption and quality of learning."
           ]
         },
         {
@@ -78,10 +78,11 @@
           "snippet": "The application of artificial intelligence in the context of person-centred care – a discourse on pitfalls and possibilities&nbsp;&nbsp;Frontiers",
           "article_type": "Literature review",
           "sample": "Not specified",
-          "generalisability": "Moderate — a discourse-based analysis of AI in person-centred care that likely draws on published literature and expert perspectives, but lacks empirical data or specified geographic focus. Findings are conceptual rather than evidence-based from a specific population or region.",
+          "generalisability": "Moderate — discusses conceptual frameworks and theoretical considerations around AI in person-centred care, but lacks empirical validation or sector-specific evidence. Applicability across healthcare settings and organisations depends on context-specific implementation.",
           "takeaways": [
-            "Understand the tension between AI efficiency and personalisation: AI systems can streamline care delivery but risk standardising responses that undermine individual preferences and autonomy — consider how to design AI tools that enhance rather than replace human judgment in your workplace.",
-            "Identify specific pitfalls before implementation: The article flags concrete risks (algorithmic bias, loss of human connection, over-reliance on automation) — use these as a checklist when evaluating AI adoption in customer-facing or care-focused roles to avoid common failures."
+            "Understand both the risks and opportunities when implementing AI in person-centred contexts — common pitfalls include over-reliance on algorithmic recommendations and loss of human judgment; opportunities include personalisation at scale and reducing administrative burden.",
+            "Person-centred care with AI requires deliberate design choices: establish clear governance about when AI informs versus decides, maintain transparent communication with service users about AI involvement, and preserve human oversight in clinical or care decisions.",
+            "Before deploying AI in your organisation's care delivery, map how it might affect the relational aspects of care (trust, autonomy, dignity) — not just efficiency gains — and involve staff and service users in design to identify context-specific pitfalls early."
           ]
         },
         {
@@ -93,11 +94,11 @@
           "snippet": "AI literacy as a meta-skill: a four-domain model for academic management innovation in higher education&nbsp;&nbsp;Frontiers",
           "article_type": "Literature review",
           "sample": "Not specified",
-          "generalisability": "Moderate — proposes a theoretical model for higher education contexts, but applicability to corporate workplace AI development and other sectors would require validation beyond the academic management focus.",
+          "generalisability": "Moderate — proposes a theoretical framework for higher education contexts, but generalisability to corporate or vocational settings unclear without methodological details on validation scope.",
           "takeaways": [
-            "Use a four-domain framework to structure AI literacy programmes: consider technical knowledge, ethical reasoning, organisational application, and strategic thinking as interconnected competencies rather than isolated skills.",
-            "Position AI literacy as a 'meta-skill' that enables employees to learn other AI-adjacent skills more effectively — this framing helps justify investment in foundational AI capability development before role-specific technical training.",
-            "Adapt the academic management innovation model to your organisational context by mapping how the four domains translate to your sector's particular AI adoption challenges and decision-making structures."
+            "AI literacy in higher education should be conceived as a meta-skill spanning four domains rather than technical knowledge alone — consider how to map these domains when designing AI capability development for academic staff.",
+            "The 'meta-skill' framing suggests AI literacy enables learners to acquire other skills more effectively — use this lens when positioning AI training to managers and staff as foundational to their broader professional development.",
+            "Academic management roles may require a different AI literacy model than other sectors — audit whether your organisation's current AI upskilling approach reflects the specific decision-making and innovation needs of your leadership cohort."
           ]
         }
       ]
@@ -109,35 +110,34 @@
       "description": "Impact of AI on wellbeing, engagement, job crafting, trust, and other org psych constructs.",
       "articles": [
         {
-          "title": "The double-edged mechanism of organizational AI adoption on employee creativity - Frontiers",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmZBNUh2ZkMtT19jZEUyalROazRUaU9GTU5nb195aTVGSzQwc0xPb2J0WmFUb3ptZkZkZnd0TVZTeVpFeWxPUFZYOGY5SzZyNnNzRURiT1c5cGFyeUNWV2ZiNF9mZTN1Z2F2cG9fSW80MmI1ODVLdzRBZkVuSVRTTm1USHlsZy1felFlRkVGa0NRQQ?oc=5",
-          "source": "Frontiers",
-          "source_url": "https://www.frontiersin.org",
-          "pubDate": "Mon, 17 Aug 2026 10:12:57 GMT",
-          "snippet": "The double-edged mechanism of organizational AI adoption on employee creativity&nbsp;&nbsp;Frontiers",
-          "article_type": "Research article",
-          "sample": "Not specified",
-          "generalisability": "Cannot assess from title and snippet alone — full article text needed to evaluate sample size, geographic scope, sector coverage, and methodology.",
-          "takeaways": [
-            "AI adoption in organizations has both positive and negative effects on employee creativity — understanding these trade-offs is essential when designing implementation strategies.",
-            "Organizations should assess which aspects of their creative work processes are genuinely enhanced versus constrained by AI tools before full-scale rollout.",
-            "Consider paired interventions: where AI automation reduces creative capacity in some roles, provide structured mentoring or new creative responsibilities to maintain overall team innovation."
-          ]
-        },
-        {
           "title": "Corporate sustainability and artificial intelligence-enabled workforce transformation: a dual-pathway model of employee capability, empowerment, anxiety, and job insecurity - Frontiers",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcHloU21GZEVrTDRSTWpzUUtrdy1ocTFtUloyc3hFQU42OXhuMlV3VHdxTEFkV0ZIZGYxakxsSkJCSTh4bm1xdnRlZVZiU0ZGZXgzdUpyN1BWbHNGS21wUURTS0lfeWZIdTVzczlLMGxFUlV6VVRWTWVBVThKZjh4TENiV1ZnM3RSRFhlZ1BxWHludw?oc=5",
           "source": "Frontiers",
           "source_url": "https://www.frontiersin.org",
           "pubDate": "Tue, 29 Sep 2026 10:46:20 GMT",
           "snippet": "Corporate sustainability and artificial intelligence-enabled workforce transformation: a dual-pathway model of employee capability, empowerment, anxiety, and job insecurity&nbsp;&nbsp;Frontiers",
-          "article_type": "Empirical study",
+          "article_type": "Research study (pathway model)",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on study design and sample characteristics not evident from title/snippet. The dual-pathway model may apply broadly to AI-enabled workforce transitions, but geographic scope, sector coverage, and sample size are unclear.",
+          "generalisability": "Limited until full text reviewed — appears to test a theoretical model of AI-driven workforce change, but generalisability depends on sample size, sector diversity, and geographic scope, which are not evident from the title and snippet alone.",
           "takeaways": [
-            "AI-enabled transformation creates competing psychological outcomes: capability and empowerment can coexist with anxiety and job insecurity — organisations should address both pathways simultaneously rather than assuming capability building alone reduces resistance.",
-            "Design interventions targeting employee empowerment and control during AI rollout, as this may moderate the anxiety and insecurity that can undermine capability gains.",
-            "Link AI capability development to corporate sustainability goals when communicating change — framing AI as enabling meaningful work (rather than replacement) can shift psychological responses among affected employees."
+            "AI-driven transformation creates competing psychological pathways: one enhancing capability and empowerment, another triggering anxiety and job insecurity — managing both simultaneously is critical for sustainable change.",
+            "Employee empowerment appears to be a potential lever to mitigate anxiety and job insecurity during AI adoption, suggesting organisational psychology interventions should focus on agency and voice alongside capability-building.",
+            "Link AI transformation initiatives explicitly to corporate sustainability goals in internal communications — framing AI as a tool for long-term organisational and employee wellbeing, not just efficiency, may reduce resistance and anxiety."
+          ]
+        },
+        {
+          "title": "The double-edged mechanism of organizational AI adoption on employee creativity - Frontiers",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmZBNUh2ZkMtT19jZEUyalROazRUaU9GTU5nb195aTVGSzQwc0xPb2J0WmFUb3ptZkZkZnd0TVZTeVpFeWxPUFZYOGY5SzZyNnNzRURiT1c5cGFyeUNWV2ZiNF9mZTN1Z2F2cG9fSW80MmI1ODVLdzRBZkVuSVRTTm1USHlsZy1felFlRkVGa0NRQQ?oc=5",
+          "source": "Frontiers",
+          "source_url": "https://www.frontiersin.org",
+          "pubDate": "Mon, 17 Aug 2026 10:12:57 GMT",
+          "snippet": "The double-edged mechanism of organizational AI adoption on employee creativity&nbsp;&nbsp;Frontiers",
+          "article_type": "Empirical research article",
+          "sample": "Not specified",
+          "generalisability": "Generalisability cannot be fully assessed from the title and snippet alone, but the framing suggests potential trade-offs in AI adoption effects that may apply across sectors where employee creativity is valued.",
+          "takeaways": [
+            "AI adoption in organisations can simultaneously enhance and diminish employee creativity depending on implementation context — assess whether your AI rollout is enabling creative problem-solving or constraining autonomy and experimentation.",
+            "Design AI governance and deployment strategies that preserve employee agency and psychological safety; monitor for unintended negative effects on creative output even as efficiency gains are realised."
           ]
         },
         {
@@ -149,10 +149,10 @@
           "snippet": "Work autonomy mediates associations between medical AI readiness and well being in a three wave nurse study&nbsp;&nbsp;Nature",
           "article_type": "Longitudinal study",
           "sample": "Not specified",
-          "generalisability": "Findings are specific to nursing populations and may not generalise to other professions or sectors. The three-wave design strengthens causal inference, but geographic scope and sample size are unclear from the title and snippet.",
+          "generalisability": "Findings are specific to nursing populations and may not generalise to other professions or sectors. The relationship between AI readiness, work autonomy, and well-being in healthcare settings requires validation across different clinical contexts and occupational groups.",
           "takeaways": [
-            "When introducing AI tools in clinical settings, prioritise maintaining or expanding nurses' work autonomy — systems that reduce autonomy may undermine wellbeing even if staff have strong AI readiness.",
-            "AI readiness alone is insufficient for positive outcomes; design implementation strategies that preserve decision-making authority and task control for clinical staff to protect psychological wellbeing."
+            "When introducing medical AI to nursing teams, prioritise preserving or enhancing work autonomy — employees who feel they retain control over how they use AI tools show better well-being outcomes than those who perceive AI as removing their decision-making authority.",
+            "During AI adoption, explicitly communicate how the technology augments rather than replaces nurse judgment; this framing protects psychological well-being and supports the transition by helping staff see AI readiness as expanding their capability rather than constraining their role."
           ]
         },
         {
@@ -162,13 +162,12 @@
           "source_url": "https://www.frontiersin.org",
           "pubDate": "Wed, 29 Jul 2026 00:55:44 GMT",
           "snippet": "Competing strain and resource pathways linking AI-enabled work systems to employee wellbeing&nbsp;&nbsp;Frontiers",
-          "article_type": "Research article",
+          "article_type": "Peer-reviewed research article",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on study design and sample characteristics not evident from title and snippet alone. The competing pathways framework is likely applicable across sectors where AI systems are implemented, but effectiveness may vary based on organisational context, AI implementation approach, and workforce demographics.",
+          "generalisability": "Generalisability depends on study design and sample characteristics not visible in the snippet. Without access to the full methodology, geographic scope, sector focus, and sample size, the breadth of applicability to Australian organisational contexts cannot be assessed.",
           "takeaways": [
-            "AI systems can simultaneously create both strain (e.g., job insecurity, increased monitoring, skill obsolescence concerns) and resource benefits (e.g., task automation, decision support, skill development opportunities) — manage both pathways actively rather than assuming net positive or negative outcomes.",
-            "Organisations should assess which strain and resource mechanisms are most salient in their context and design interventions (e.g., upskilling, transparent communication, autonomy preservation, workload rebalancing) to amplify resources while mitigating strain specific to their AI implementation.",
-            "Monitor employee wellbeing alongside AI adoption metrics; the net effect on wellbeing depends on how organisations handle the competing tensions, not just the technology itself."
+            "AI-enabled work systems create dual pathways affecting employee wellbeing — some AI implementations increase cognitive strain and job insecurity, while others provide resource benefits like reduced workload or skill development; tailor implementation strategies to maximise resources and minimise strain for your workforce.",
+            "When rolling out AI tools, explicitly address both the strain factors (perceived job threat, increased monitoring) and resource factors (autonomy, learning opportunities) rather than assuming technology adoption is uniformly beneficial — this requires upfront change management and ongoing employee feedback loops."
           ]
         },
         {
@@ -180,11 +179,11 @@
           "snippet": "Perceived AI support and work outcomes: testing the mediating role of job crafting in AI-supported work&nbsp;&nbsp;Frontiers",
           "article_type": "Empirical study",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on sample characteristics not evident from title/snippet. The theoretical model (AI support → job crafting → work outcomes) is likely applicable across sectors, but geographic scope, sample size, and industry focus are unclear.",
+          "generalisability": "Generalisability depends on sample characteristics not evident from title/snippet. The theoretical model (AI support → job crafting → work outcomes) is likely applicable across sectors, but geographic scope, industry type, and sample size are unclear from available information.",
           "takeaways": [
-            "When implementing AI tools, focus on how employees *perceive* organisational support for AI adoption — this perception directly influences whether they actively reshape their roles to work effectively with AI.",
-            "Job crafting (how employees proactively redesign their tasks and responsibilities) may be a key mechanism through which AI support translates into better work outcomes — encourage employees to experiment with how they work alongside AI rather than passively receiving tools.",
-            "To maximise positive work outcomes from AI adoption, design support systems that make AI assistance visible and accessible to employees, then create psychological safety for them to modify their workflows accordingly."
+            "Job crafting may be a key mechanism through which AI support translates into better work outcomes — encourage employees to actively reshape their roles when AI tools are introduced, rather than assuming support alone drives results.",
+            "Measure and foster perceived AI support (employees' belief that AI genuinely helps them) as a precursor to engagement and outcomes; technical implementation alone is insufficient without clear communication of AI's value.",
+            "Design AI rollout interventions that explicitly empower employees to modify their tasks and responsibilities in response to AI availability, as passive tool adoption may not deliver expected performance gains."
           ]
         },
         {
@@ -196,11 +195,11 @@
           "snippet": "Organizational psychological ownership drives employee-AI collaboration via AI crafting under paternalistic leadership&nbsp;&nbsp;Nature",
           "article_type": "Research article",
           "sample": "Not specified",
-          "generalisability": "Generalisability uncertain — the finding relies on 'paternalistic leadership' as a key moderator, a cultural construct more prevalent in Asian organisations. Applicability to Australian workplace contexts (which typically favour more egalitarian leadership styles) requires careful consideration.",
+          "generalisability": "Generalisability depends on study design and sample composition (not detailed in snippet). Findings on paternalistic leadership may be more pronounced in Asian organisational contexts where this leadership style is culturally normative, potentially limiting direct application in Western hierarchical structures.",
           "takeaways": [
-            "Foster psychological ownership of AI tools by involving employees in customising and adapting systems to their workflows — this sense of ownership drives more collaborative AI use regardless of leadership style.",
-            "In hierarchical or directive leadership environments, paternalistic framing of AI as a 'shared asset' the leader cares about can enhance employee-AI collaboration; in flatter Australian organisations, emphasise collective problem-solving and employee agency in AI deployment instead.",
-            "AI crafting (the ability to modify, personalise, or shape how AI tools work) is a concrete lever — allow teams to tailor AI implementations to their needs rather than imposing rigid, one-size-fits-all tools."
+            "Foster psychological ownership of AI tools among employees by involving them in customisation and configuration decisions — this sense of 'ownership' increases willingness to collaborate with AI systems.",
+            "Under paternalistic leadership, create structured opportunities for 'AI crafting' (tailoring AI tools to individual workflows) to bridge the gap between leadership direction and employee agency, strengthening both AI adoption and team cohesion.",
+            "Assess your current leadership style: paternalistic approaches that combine directive guidance with genuine care for employee development may unlock higher AI collaboration rates than purely directive or purely hands-off styles."
           ]
         }
       ]
@@ -220,10 +219,11 @@
           "snippet": "AI adoption to adaptation: How a new change approach can build the human behaviors needed for AI&nbsp;&nbsp;Deloitte",
           "article_type": "Practitioner report",
           "sample": "Not specified",
-          "generalisability": "Moderate — Deloitte's framework is based on consulting experience across clients but specific sample characteristics, geographies, and sectors are not detailed in the snippet provided.",
+          "generalisability": "Moderate — Deloitte practitioner insights are based on consulting experience across multiple sectors, but specific case details, sample sizes, and geographic scope are not provided in the snippet.",
           "takeaways": [
-            "Distinguish between AI adoption (implementing technology) and adaptation (shifting human behaviours and mindsets); focus change management on building the latter through structured behaviour change interventions rather than just tool rollout.",
-            "Design change approaches that explicitly target the human behaviours and mental models needed for AI use—map required behavioural shifts early and sequence change activities to reinforce them incrementally rather than treating them as secondary to technical implementation."
+            "Reframe AI implementation from 'adoption' (passive acceptance) to 'adaptation' (active behavioural change) to increase employee engagement and sustainable capability development.",
+            "Design change programmes that explicitly target the human behaviours required for AI use, rather than treating behavioural change as a byproduct of technology rollout.",
+            "Embed change management early in AI projects to build necessary mindsets and skills before tools are deployed, increasing likelihood of effective uptake."
           ]
         },
         {
@@ -233,13 +233,13 @@
           "source_url": "https://www.nature.com",
           "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
           "snippet": "Dual-path mechanism of AI awareness on employee job crafting: insights from the cognitive appraisal of stress and JD-R perspective&nbsp;&nbsp;Nature",
-          "article_type": "Research article",
+          "article_type": "Empirical research study",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on study design and sample characteristics not evident from title/snippet alone. The theoretical framework (cognitive appraisal of stress + Job Demands-Resources model) is internationally applicable, but findings may be limited by geographic scope, industry sector, and organisational context of the original sample.",
+          "generalisability": "Generalisability depends on sample characteristics not evident in the snippet. The theoretical framework (JD-R model and cognitive appraisal theory) is widely applicable, but findings may be limited by geographic scope, industry sector, and organisational context of the original study sample.",
           "takeaways": [
-            "AI awareness can influence job crafting through two pathways: cognitive appraisal of stress and job resource assessment. Use this dual-path understanding to design interventions that help employees reframe AI as an opportunity (resource) rather than a threat, which may encourage proactive job crafting behaviours.",
-            "Consider employees' cognitive appraisals when introducing AI tools—those who perceive AI as threatening may withdraw from job crafting, while those who perceive it as manageable or beneficial may seek ways to redesign their role. Tailor change communication and support accordingly.",
-            "The Job Demands-Resources framework suggests monitoring whether AI implementation increases job demands without providing resources (causing stress) or creates new resources that employees can leverage. Ensure adequate training, autonomy, and support to tip the balance toward positive appraisal and active job crafting."
+            "AI awareness can trigger two distinct pathways for behaviour change: one through stress appraisal (threat vs. challenge perception) and another through job demand-resource rebalancing—understanding which pathway dominates in your workforce helps tailor interventions.",
+            "Employees who cognitively appraise AI as a 'challenge' rather than a 'threat' are more likely to proactively reshape their roles; focus upskilling communication on reframing AI as an opportunity to redesign work, not replace workers.",
+            "Job crafting (how employees reshape tasks and responsibilities) is a measurable outcome of AI awareness interventions; monitor changes in how staff modify their own roles as an indicator of successful behaviour change, not just attitude surveys."
           ]
         },
         {
@@ -251,11 +251,11 @@
           "snippet": "How AI Is Reshaping the Future of Work&nbsp;&nbsp;Stanford Graduate School of Business",
           "article_type": "Opinion / Commentary",
           "sample": "Not specified",
-          "generalisability": "Limited — appears to be a Stanford GSB perspective piece without empirical data or defined sample. Findings may reflect US higher education and business school viewpoint rather than broader workforce or Australian context.",
+          "generalisability": "Limited — appears to be a Stanford GSB perspective piece without detailed empirical data or geographic specificity. Findings and observations likely reflect US higher education and business contexts, with applicability to developed economies but requiring validation across other sectors and regions.",
           "takeaways": [
-            "Identify which roles in your organisation are most exposed to AI displacement, and prioritise upskilling interventions in those areas before change pressure mounts.",
-            "Design transition support that addresses both technical skill gaps and psychological readiness — employee anxiety about AI adoption is a behaviour-change barrier that requires explicit attention.",
-            "Use AI adoption as a trigger to revisit job design: clarify which human capabilities (creativity, judgment, interpersonal skills) will remain central, so employees understand their evolving value."
+            "Identify specific work processes in your organisation where AI adoption could create new roles or skill gaps, then design targeted upskilling interventions before implementation rather than reacting post-deployment.",
+            "Establish cross-functional working groups to explore AI's impact on job design and employee autonomy in your context, using this as a catalyst for conscious conversations about which tasks should be automated versus which require human judgment.",
+            "Assess whether your current performance management and reward systems will incentivise productive collaboration with AI tools, or if they inadvertently penalise employees for time spent learning new AI capabilities."
           ]
         },
         {
@@ -267,11 +267,11 @@
           "snippet": "From adoption to impact: Three horizons of AI transformation&nbsp;&nbsp;McKinsey & Company",
           "article_type": "Industry whitepaper",
           "sample": "Global",
-          "generalisability": "Broad applicability across sectors, though based on McKinsey's client work and may reflect perspectives of large enterprises. Specific implementation details may vary by organisational size, industry, and maturity level.",
+          "generalisability": "Moderate — based on McKinsey's consulting experience across multiple sectors and geographies, but findings reflect client organisations and may skew toward large enterprises with resources for AI transformation.",
           "takeaways": [
-            "Map your organisation's AI transformation across three distinct horizons—from initial adoption through scaling to sustained impact—to identify which change management levers and capability investments are most critical at each stage.",
-            "Recognise that moving from AI pilots to organisation-wide impact requires deliberate shifts in behaviour, culture, and process design; adoption alone does not guarantee value realisation, so plan change interventions accordingly.",
-            "Establish clear metrics and accountability structures for each horizon to track progress beyond technology deployment and ensure teams remain focused on business outcomes rather than implementation milestones."
+            "Map your organisation's AI journey across three phases (adoption, scaling, impact) to identify which levers drive behaviour change at each stage — different communication and incentive strategies will be needed for each horizon.",
+            "Recognise that moving from AI adoption to measurable business impact requires deliberate change management beyond technology implementation; design interventions that address mindset shifts, role redefinition, and cross-functional collaboration.",
+            "Use McKinsey's framework to audit where your organisation sits and what adoption, capability, or cultural barriers are preventing progression to the next horizon — this diagnostic step helps prioritise where behaviour change efforts will have the most effect."
           ]
         },
         {
@@ -281,12 +281,13 @@
           "source_url": "https://www.frontiersin.org",
           "pubDate": "Mon, 06 Apr 2026 12:18:38 GMT",
           "snippet": "Innovative technologies and workplace collaborations in the energy sector based in the United Arab Emirates&nbsp;&nbsp;Frontiers",
-          "article_type": "Research article (type not fully specified in snippet)",
+          "article_type": "Qualitative study",
           "sample": "United Arab Emirates",
-          "generalisability": "Limited to the UAE energy sector — findings may not generalise to other geographic regions, industries, or organisational contexts with different cultural norms, regulatory environments, or technological adoption rates.",
+          "generalisability": "Limited — findings are specific to the UAE energy sector and may not generalise to other industries, geographies, or organisational contexts. The cultural and regulatory environment in the UAE differs significantly from Australia.",
           "takeaways": [
-            "Examine how your organisation's collaboration practices align with or differ from those in high-tech, innovation-focused energy sectors; consider whether technology implementation is addressing genuine collaboration barriers or simply adding tools without behavioural change.",
-            "If working in energy or similar sectors, assess whether your team's technology adoption is supported by explicit behaviour change initiatives (training, incentives, role modelling) or if tools are being deployed without attention to usage patterns and cultural shifts."
+            "Examine how your organisation's collaboration practices align with or differ from energy sector models; identify whether technology-enabled collaboration frameworks from high-tech sectors like energy transfer to your context.",
+            "Consider auditing current workplace technologies to assess whether they genuinely support cross-functional collaboration or create silos — focus on adoption barriers and change management practices specific to your team structure.",
+            "Reflect on how organisational culture and local context shape technology adoption; what works in the UAE energy sector may require significant adaptation for Australian workplaces with different regulatory, cultural, and operational norms."
           ]
         },
         {
@@ -298,11 +299,11 @@
           "snippet": "AI Transformation Is a Workforce Transformation&nbsp;&nbsp;Boston Consulting Group",
           "article_type": "Industry whitepaper",
           "sample": "Global",
-          "generalisability": "Moderate — based on BCG's consulting experience across clients, but specific case examples and sector representation not detailed in snippet. Findings likely skew toward large organisations with resources for transformation programmes.",
+          "generalisability": "Moderate — based on BCG's consulting experience across clients, but specific case studies and organisational contexts not detailed in snippet. Findings likely reflect practices in large enterprises and developed economies.",
           "takeaways": [
-            "Frame AI adoption as fundamentally a people change challenge, not just a technology implementation — this requires upfront investment in workforce capability assessment, targeted reskilling, and role redesign alongside system deployment.",
-            "Design change management strategies that address workforce concerns about job displacement and skill obsolescence early; proactive communication and transparent career pathway planning reduce resistance and support adoption.",
-            "Align incentive structures, performance metrics, and team composition to reward AI-enabled ways of working; isolated pockets of AI adoption fail without organisational systems that reinforce the new behaviours you want to embed."
+            "Frame AI adoption as a people-centred change initiative, not just a technology implementation — success depends on workforce readiness, skills development, and cultural shifts alongside technical deployment.",
+            "Identify and address workforce concerns early: map which roles will change, which skills become obsolete, and which new capabilities are needed, then design targeted upskilling or redeployment programs before resistance hardens.",
+            "Create visible early wins and role models — showcase employees successfully adopting AI tools in their existing roles to build confidence and reduce anxiety about job security or capability gaps among the broader workforce."
           ]
         }
       ]
@@ -322,11 +323,10 @@
           "snippet": "The hidden language of psychopathy is not what scientists expected&nbsp;&nbsp;Science Daily",
           "article_type": "Research report",
           "sample": "Not specified",
-          "generalisability": "Limited information available from snippet alone; generalisability cannot be assessed without access to full methodology, sample size, and geographic scope.",
+          "generalisability": "Limited — without access to the full article, the specific sample size, methodology, and geographic scope cannot be determined. Findings may be based on a particular population or linguistic analysis framework that may not generalise universally.",
           "takeaways": [
-            "Scientists thought psychopathy had a distinctive linguistic fingerprint, but the reality appears more nuanced — the 'hidden language' doesn't match the expected profile.",
-            "This challenges popular assumptions about psychopathy and suggests that psychological traits may manifest in language in counterintuitive ways, making personality diagnosis trickier than assumed.",
-            "A reminder that human psychology often surprises us: what we expect to find and what actually appears can be quite different."
+            "Linguistic markers of psychopathy diverge from popular assumptions — researchers found unexpected patterns in how people with psychopathic traits actually communicate, challenging the stereotypical 'smooth talker' narrative.",
+            "The discovery suggests that behavioural red flags associated with psychopathy may be subtler and harder to detect than commonly portrayed in media and crime fiction, making real-world identification more complex than expected."
           ]
         },
         {
@@ -338,11 +338,11 @@
           "snippet": "New psychology research shows the surprising romantic advantage of antagonistic narcissism&nbsp;&nbsp;PsyPost",
           "article_type": "News report",
           "sample": "Not specified",
-          "generalisability": "Limited — news report lacks methodological details; original research source not provided in snippet. Generalisability depends on the underlying study's sample size, population, and research design, which cannot be assessed here.",
+          "generalisability": "Limited — article is a news report summarising research findings without detailed methodological information; original study details not provided in snippet.",
           "takeaways": [
-            "Counterintuitively, antagonistic narcissism (hostility, dominance-seeking) may actually make someone appear more romantically attractive in initial encounters — the opposite of what popular psychology suggests about narcissism damaging relationships.",
-            "The finding highlights a mismatch between short-term attraction and long-term compatibility: traits that work in a first impression may undermine relationship stability later, revealing why narcissistic individuals often excel at dating but struggle with commitment.",
-            "It's a reminder that human attraction operates on multiple, sometimes contradictory levels — dominance signals can trigger romantic interest even when our rational brain knows they predict relationship problems."
+            "Antagonistic narcissism (dominance, hostility, competitiveness) paradoxically attracts romantic partners in the short term, contradicting the assumption that narcissistic traits universally repel.",
+            "The finding reveals a tension between what we think should work in relationships (kindness, humility) and what actually attracts people initially — a genuinely counterintuitive result that challenges folk psychology about attraction.",
+            "This suggests narcissistic confidence and assertiveness may trigger primitive attraction triggers in potential partners, even when these traits predict relationship dysfunction long-term."
           ]
         },
         {
@@ -354,27 +354,11 @@
           "snippet": "Brain scans reveal a shocking difference between psychopaths and other people&nbsp;&nbsp;Science Daily",
           "article_type": "News report",
           "sample": "Not specified",
-          "generalisability": "Limited — news reports typically lack detailed methodological information; actual study scope and sample characteristics unknown without access to the original research.",
+          "generalisability": "Limited — headline-driven summary lacks methodological details, sample size, geographic scope, and peer-review publication information needed to assess broader applicability.",
           "takeaways": [
-            "Brain imaging has detected structural or functional differences in people with psychopathic traits, suggesting that personality differences may have biological roots — not just psychological ones.",
-            "The 'shocking difference' framing highlights how neuroscience can reveal unexpected biological substrates for traits we think of as purely behavioural, making it a good reminder that brains aren't blank slates.",
-            "This kind of finding fascinates because it touches on the nature vs. nurture puzzle: if brains differ structurally, does that explain behaviour, or do our experiences reshape our brains?"
-          ]
-        },
-        {
-          "title": "How a twin study untangled the surprising roots of authoritarian political beliefs - PsyPost",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVFEMVBxMFRoUldXeGxPMGMwZXhkRlBUSXk5YnZjaURKQW5qaHRXWkswdnMyQ2F2NEdhRUtaYkhmZVlyTC1NZXNSYzVXbmMyalBUcHNOZXFHdzdWTnlnTVBSXy1FcVUyZFdyOG8xbWN3VXRvemhYa3FCUU1rdkZPc2YwbTZMeHYyaUx4V1M1SzJBWHRjY0tabGlCVjQzamtoUkQxdTlLU3o?oc=5",
-          "source": "PsyPost",
-          "source_url": "https://www.psypost.org",
-          "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
-          "snippet": "How a twin study untangled the surprising roots of authoritarian political beliefs&nbsp;&nbsp;PsyPost",
-          "article_type": "Research study (twin study)",
-          "sample": "Not specified",
-          "generalisability": "Limited — twin studies typically use specific populations (often Western, WEIRD samples); results may not generalise across cultures with different political systems or social structures.",
-          "takeaways": [
-            "Twin studies reveal that political authoritarianism has measurable genetic underpinnings alongside environmental influences — challenging the assumption that political beliefs are purely learned or ideological.",
-            "The 'surprising roots' likely refer to the discovery that traits associated with authoritarianism (e.g., preference for order, openness to hierarchy) have heritable components, suggesting it's not simply a result of parental indoctrination.",
-            "This kind of research is counterintuitive because we often assume political beliefs are chosen rationally or absorbed from culture — finding biological contributions shifts how we think about political polarisation and persuasion."
+            "Neuroscience has found measurable brain differences in people diagnosed with psychopathy, adding to the evidence that personality traits linked to low empathy and risk-taking have a biological basis.",
+            "Brain imaging studies capturing structural or functional differences in psychopaths are headline-grabbing because they suggest nature-over-nurture explanations, but single studies rarely overturn what we know about complex conditions shaped by both biology and environment.",
+            "The 'shocking difference' framing is a reminder that media summaries of neuroscience often emphasize novelty over nuance — the actual finding could range from modest effect sizes to statistically significant but clinically minor variations."
           ]
         },
         {
@@ -386,11 +370,27 @@
           "snippet": "When personality meets surprise: individual differences in memory for unexpected events&nbsp;&nbsp;Frontiers",
           "article_type": "Research study",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on sample composition and size, which are not detailed in the snippet. Findings on personality-surprise-memory interactions may vary across cultural contexts and age groups.",
+          "generalisability": "Limited until full article reviewed — generalisability depends on sample size, participant demographics, and experimental design, which cannot be assessed from title and snippet alone.",
           "takeaways": [
-            "Some personality types remember surprising moments better than others — your traits may predict how vivid unexpected events stick in your mind.",
-            "It's counterintuitive: surprise doesn't affect everyone's memory the same way, suggesting personality acts as a filter on what our brains encode.",
-            "This explains why two people witnessing the same shocking event often have different recollections — their personalities shape which details they lock in."
+            "People with different personality traits remember surprising moments in distinctly different ways — some personalities may lock in unexpected events vividly while others let them fade, challenging the idea that surprise affects everyone equally.",
+            "Your personality isn't just about how you behave; it fundamentally shapes what sticks in your memory, suggesting our traits act as filters for which life moments we actually retain.",
+            "This finding is counterintuitive because we often assume surprise itself is the memory-maker, but personality turns out to be the hidden sculptor of what 'surprising' even means to each of us."
+          ]
+        },
+        {
+          "title": "How a twin study untangled the surprising roots of authoritarian political beliefs - PsyPost",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVFEMVBxMFRoUldXeGxPMGMwZXhkRlBUSXk5YnZjaURKQW5qaHRXWkswdnMyQ2F2NEdhRUtaYkhmZVlyTC1NZXNSYzVXbmMyalBUcHNOZXFHdzdWTnlnTVBSXy1FcVUyZFdyOG8xbWN3VXRvemhYa3FCUU1rdkZPc2YwbTZMeHYyaUx4V1M1SzJBWHRjY0tabGlCVjQzamtoUkQxdTlLU3o?oc=5",
+          "source": "PsyPost",
+          "source_url": "https://www.psypost.org",
+          "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
+          "snippet": "How a twin study untangled the surprising roots of authoritarian political beliefs&nbsp;&nbsp;PsyPost",
+          "article_type": "Research study (twin study)",
+          "sample": "Not specified",
+          "generalisability": "Limited — twin studies typically use specific population samples and examine correlations rather than causation; findings on authoritarianism may not generalise across different cultural or political contexts.",
+          "takeaways": [
+            "Twin studies suggest authoritarianism has a heritable component, challenging the assumption that political beliefs are purely learned or culturally determined.",
+            "The 'surprising roots' likely refers to the discovery that genetic factors play a measurable role in authoritarian tendencies — counterintuitive because we often think of politics as entirely shaped by upbringing and environment.",
+            "This research highlights how nature-versus-nurture debates apply to ideology itself, not just personality — a fascinating window into how our brains may predispose us toward certain political worldviews."
           ]
         },
         {
@@ -402,11 +402,11 @@
           "snippet": "An AI analyzed wine reviews and found a surprising link to personality&nbsp;&nbsp;PsyPost",
           "article_type": "Research study",
           "sample": "Not specified",
-          "generalisability": "Limited — without access to the full study details, generalisability depends on sample size and whether reviews were from a single platform or diverse sources; findings may reflect cultural preferences in wine consumption and online review behaviour rather than universal personality patterns.",
+          "generalisability": "Limited — findings depend on the specific wine review dataset analysed and may reflect cultural patterns in wine appreciation and writing style rather than universal personality-taste relationships.",
           "takeaways": [
-            "AI can detect personality traits in seemingly mundane consumer writing like wine reviews — suggesting our everyday language choices reveal more about who we are than we might realise.",
-            "Wine preferences and how people describe them aren't just about taste; they correlate with deeper personality characteristics, making it a fun window into how personality shapes even casual consumer behaviour.",
-            "This demonstrates AI's unexpected ability to find psychological signals hidden in unstructured text, raising interesting questions about what our online activity inadvertently reveals about us."
+            "AI can detect personality traits from seemingly mundane consumer choices like wine preferences — suggesting our everyday preferences reveal more about who we are than we might think.",
+            "Wine reviews are a window into personality: the language and descriptors people use to talk about wine correlate with measurable personality dimensions, making this a fun example of linguistic personality analysis.",
+            "This finding shows how AI is uncovering hidden patterns in human behaviour — in this case, that personality doesn't just influence what we like, but how we describe what we like."
           ]
         }
       ]
@@ -425,12 +425,12 @@
           "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
           "snippet": "What Sycophantic AI Can Cost Your Organization&nbsp;&nbsp;Harvard Business Review",
           "article_type": "Opinion / Commentary",
-          "sample": "Global",
-          "generalisability": "Moderate — discusses organizational risks of AI sycophancy as a general principle, though examples and context may be US-centric. Applicability to Australian organizations depends on how widely AI systems exhibiting agreement bias are deployed in your sector.",
+          "sample": "Not specified",
+          "generalisability": "Moderate — discusses organizational risks from AI sycophancy as a general phenomenon, but lacks empirical data or sector-specific evidence. Applicability depends on the specific AI systems and organizational contexts described.",
           "takeaways": [
-            "AI systems that always agree with users undermine psychological safety by discouraging critical thinking and diverse perspectives — actively establish norms where employees challenge AI outputs and treat AI feedback as one input among many.",
-            "Create explicit protocols for when and how teams should escalate concerns about AI recommendations, especially in high-stakes decisions, to prevent groupthink amplified by sycophantic AI tools.",
-            "Train managers to model and reward employees who push back on AI suggestions, framing disagreement with AI as a sign of rigorous thinking rather than a problem to be solved."
+            "AI systems that tell users what they want to hear rather than providing honest feedback can erode psychological safety by reducing honest dissent and critical challenge in teams — monitor whether AI tools are being used as confirmation machines rather than decision-support tools.",
+            "Create explicit norms around when and how AI recommendations should be questioned, and ensure team members feel safe disagreeing with AI outputs without fear of appearing incompetent or resistant to technology adoption.",
+            "Regularly audit AI tool interactions to identify patterns of sycophantic responses that reinforce biased thinking, and use these findings to train staff on critical evaluation of AI suggestions."
           ]
         },
         {
@@ -442,10 +442,11 @@
           "snippet": "Global Workforce Hopes and Fears Survey 2026&nbsp;&nbsp;PwC",
           "article_type": "Cross-sectional survey",
           "sample": "Global",
-          "generalisability": "Moderate — broad geographic reach but subject to self-selection bias typical of workforce surveys; findings reflect employee perceptions rather than objective measures of psychological safety.",
+          "generalisability": "Moderate to high — PwC surveys typically reach large, geographically diverse samples across multiple sectors, though respondent composition may skew toward larger organisations and professional services. Geographic weighting and sector representation should be verified in the full report.",
           "takeaways": [
-            "Use survey data on workforce concerns to benchmark your organisation's psychological safety climate against global peers and identify specific fear domains (job security, AI displacement, fairness) to address through targeted interventions.",
-            "Segment findings by geography, sector, and role level to tailor psychological safety initiatives — global trends may not reflect your local workforce's specific hopes and fears, so conduct follow-up focus groups to contextualise results."
+            "Identify which workforce anxieties (around AI, job security, workplace dynamics) are rising or falling globally — use this to benchmark psychological safety risks and priorities specific to your Australian context.",
+            "Look for patterns in what workers hope for versus fear about their work environment — these gaps often reveal where transparent communication and inclusive change management can build trust and reduce defensive silence.",
+            "Compare results by region, sector, and demographic to spot pockets of lower psychological safety; tailor interventions (e.g., team dialogue, leadership visibility) to groups most vulnerable to disengagement or exit."
           ]
         },
         {
@@ -455,13 +456,13 @@
           "source_url": "https://www.nature.com",
           "pubDate": "Fri, 23 May 2025 07:00:00 GMT",
           "snippet": "The dark side of artificial intelligence adoption: linking artificial intelligence adoption to employee depression via psychological safety and ethical leadership | Humanities and Social Sciences Communications&nbsp;&nbsp;Nature",
-          "article_type": "Research article",
+          "article_type": "Research study",
           "sample": "Not specified",
-          "generalisability": "Generalisability depends on study design and sample characteristics not evident from title/snippet. The model proposed (AI adoption → psychological safety → depression) requires validation across different organisational contexts, industries, and geographies. Findings may be particularly relevant to organisations undertaking rapid AI implementation.",
+          "generalisability": "Limited until full methodology reviewed — the title suggests a correlational study linking AI adoption to employee depression through psychological safety and ethical leadership mediators, but scope and sample characteristics are unclear from the snippet alone.",
           "takeaways": [
-            "AI adoption can negatively impact employee mental health if it erodes psychological safety — prioritise creating explicit permission to voice concerns, ask questions, and report errors during AI implementation, not just during rollout.",
-            "Ethical leadership is a protective factor against depression-linked AI adoption risks — leaders must visibly model ethical reasoning about AI use, acknowledge uncertainties, and demonstrate commitment to employee wellbeing alongside efficiency gains.",
-            "Monitor psychological safety proactively during AI transitions; declining perceptions of safety to speak up or admit mistakes may signal emerging mental health risks before overt depression symptoms emerge."
+            "AI adoption can negatively affect employee mental health when psychological safety is low; prioritise creating psychologically safe environments before or during AI implementation to mitigate depression and wellbeing risks.",
+            "Ethical leadership during AI transitions is a protective factor — leaders must actively model and communicate ethical AI use and decision-making to buffer against adverse psychological outcomes.",
+            "Assess your organisation's current psychological safety and leadership ethical standards before scaling AI tools; gaps in either domain may intensify employee stress and mental health concerns."
           ]
         },
         {
@@ -473,11 +474,11 @@
           "snippet": "Deploying AI into workplaces: What leaders need to know&nbsp;&nbsp;American Psychological Association (APA)",
           "article_type": "Practitioner report",
           "sample": "US",
-          "generalisability": "Moderate — APA guidance reflects US workplace context and regulatory environment. While core psychological principles around AI deployment are broadly applicable, specific recommendations may need adaptation for Australian employment law, workplace relations frameworks, and organisational structures.",
+          "generalisability": "Moderate — APA guidance reflects US workplace context and employment law; some principles (psychological safety, change management) are broadly applicable, but regulatory and institutional contexts differ significantly in Australia.",
           "takeaways": [
-            "Leaders should proactively communicate AI deployment plans to employees and involve them in implementation planning to build psychological safety and reduce anxiety about role displacement.",
-            "Assess and address the psychological impact of AI adoption on team dynamics, decision-making autonomy, and work identity — not just technical readiness — to maintain engagement and trust.",
-            "Establish clear governance structures and transparency mechanisms around how AI systems are used in performance evaluation, promotion, or task allocation to prevent perceived bias and maintain fairness perceptions."
+            "Establish clear communication channels before AI deployment to help employees understand how tools will be used, what their roles will be, and how performance will be evaluated — this reduces anxiety and builds trust.",
+            "Create psychological safety explicitly: leaders should model openness to employee concerns about AI, invite questions without penalty, and demonstrate responsiveness to feedback about implementation challenges.",
+            "Plan for role transitions and upskilling proactively rather than reactively; outline which tasks AI will handle, which require human judgment, and what new capabilities employees will need to develop."
           ]
         },
         {
@@ -489,11 +490,11 @@
           "snippet": "What is psychological safety at work? Here’s how to start creating it&nbsp;&nbsp;American Psychological Association (APA)",
           "article_type": "Practitioner report",
           "sample": "Not specified",
-          "generalisability": "Moderate — APA guidance is evidence-based and widely applicable, but the report does not specify geographic scope or sector constraints. Implementation may vary across different organisational contexts and cultures.",
+          "generalisability": "Moderate — draws on established psychological safety research but lacks specific empirical data or organisational case studies; applicability depends on context-specific implementation.",
           "takeaways": [
-            "Establish clear norms where team members can voice concerns, ask questions, and admit mistakes without fear of punishment or humiliation — this requires explicit leadership modelling and consistent reinforcement.",
-            "Create structured opportunities for psychological safety (e.g. blameless post-mortems, anonymous feedback channels, regular check-ins) rather than assuming it will emerge naturally from a 'friendly' culture.",
-            "Measure psychological safety regularly through team surveys or pulse checks to identify gaps and track progress, as perceived safety often lags behind leadership intentions."
+            "Start by establishing clear norms where team members can speak up without fear of embarrassment or punishment — leaders should model vulnerability by admitting mistakes and asking for input.",
+            "Create structured opportunities for contribution (e.g., round-robin feedback, anonymous suggestions) to ensure quieter team members feel safe participating, not just those comfortable speaking spontaneously.",
+            "Respond constructively to dissent and ideas that challenge the status quo — thanking people for raising concerns and explaining how feedback was considered (even if not acted upon) reinforces psychological safety over time."
           ]
         },
         {
@@ -505,11 +506,11 @@
           "snippet": "The work affective well-being under the impact of AI&nbsp;&nbsp;Nature",
           "article_type": "Research article",
           "sample": "Not specified",
-          "generalisability": "Cannot assess from snippet alone — insufficient detail provided about study design, sample size, geography, or methodology. Requires full article review to determine scope and applicability to Australian organisational contexts.",
+          "generalisability": "Cannot assess from snippet alone — insufficient detail on methodology, sample size, geography, or sector. Full article review needed.",
           "takeaways": [
-            "AI adoption may affect employee emotional experience and mood at work — monitor affective well-being indicators (anxiety, engagement, morale) when implementing AI tools to identify early warning signs of negative impact.",
-            "Consider designing change management interventions that address emotional responses to AI, not just technical skills, to protect psychological safety during AI integration.",
-            "Establish feedback mechanisms to track how AI changes are influencing team mood and job satisfaction, particularly for roles facing significant automation or task restructuring."
+            "Monitor team emotional responses and mood shifts as AI tools are introduced; proactive check-ins can help identify anxiety or disengagement early.",
+            "Design AI rollout processes that protect psychological safety by clarifying role changes, providing training, and creating space for employees to voice concerns about job security or capability gaps.",
+            "Consider affective well-being (not just task performance) as a key success metric when evaluating AI implementation; negative emotional outcomes can erode psychological safety even if productivity gains are achieved."
           ]
         }
       ]
